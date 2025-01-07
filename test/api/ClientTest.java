@@ -340,5 +340,11 @@ public class ClientTest extends TestCase {
                 out.write("\n");
             }
         }
+
+        //Αδειάζω τo αρχείo username.txt
+        try (PrintWriter out = new PrintWriter(new FileWriter("src/resources/username.txt")))
+        {
+            out.flush();
+        }
     }
 }
