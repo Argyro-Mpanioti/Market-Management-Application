@@ -17,10 +17,19 @@ public class ManagerTest
     @Before
     public void SetUp() throws IOException
     {
-        //Αντιγράφω το αρχείο products.txt στο αρχείο products2.txt
+        //Αντιγράφω τα αρχεία products.txt και client_details.txt στα αρχεία products2.txt και client_details2.txt
         String line;
         try(BufferedReader in=new BufferedReader(new FileReader("products.txt"));
             BufferedWriter out=new BufferedWriter(new FileWriter("products2.txt")))
+        {
+            while ((line = in.readLine()) != null)
+            {
+                out.write(line);
+                out.write("\n");
+            }
+        }
+        try(BufferedReader in=new BufferedReader(new FileReader("src/resources/client_details.txt"));
+            BufferedWriter out=new BufferedWriter(new FileWriter("src/resources/client_details2.txt")))
         {
             while ((line = in.readLine()) != null)
             {
@@ -298,7 +307,7 @@ public class ManagerTest
     @After
     public void tearDown() throws IOException
     {
-        //Αντιγράφω το αρχείο products2.txt στο αρχείο products.txt
+        //Αντιγράφω τα αρχεία products2.txt και client_details2.txt στα αρχεία products.txt και client_details.txt
         String line;
         try(BufferedReader in=new BufferedReader(new FileReader("products2.txt"));
             BufferedWriter out=new BufferedWriter(new FileWriter("products.txt")))
@@ -308,6 +317,39 @@ public class ManagerTest
                 out.write(line);
                 out.write("\n");
             }
+        }
+        try(BufferedReader in=new BufferedReader(new FileReader("src/resources/client_details2.txt"));
+            BufferedWriter out=new BufferedWriter(new FileWriter("src/resources/client_details.txt")))
+        {
+            while ((line = in.readLine()) != null)
+            {
+                out.write(line);
+                out.write("\n");
+            }
+        }
+
+        //Αδειάζω τo αρχείo username.txt
+        try (PrintWriter out = new PrintWriter(new FileWriter("src/resources/username.txt")))
+        {
+            out.flush();
+        }
+
+        //Αδειάζω τo αρχείo username1.txt
+        try (PrintWriter out = new PrintWriter(new FileWriter("src/resources/username1.txt")))
+        {
+            out.flush();
+        }
+
+        //Αδειάζω τo αρχείo username2.txt
+        try (PrintWriter out = new PrintWriter(new FileWriter("src/resources/username2.txt")))
+        {
+            out.flush();
+        }
+
+        //Αδειάζω τo αρχείo username3.txt
+        try (PrintWriter out = new PrintWriter(new FileWriter("src/resources/username3.txt")))
+        {
+            out.flush();
         }
     }
 

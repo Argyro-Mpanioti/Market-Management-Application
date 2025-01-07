@@ -112,6 +112,42 @@ public class SignUpTest
             }
         }
 
+        //Αδειάζω τo αρχείo username.txt
+        try (PrintWriter out = new PrintWriter(new FileWriter("src/resources/username_details.txt")))
+        {
+            out.flush();
+        }
+
+        //Αδειάζω τo αρχείo username1.txt
+        try (PrintWriter out = new PrintWriter(new FileWriter("src/resources/username1_details.txt")))
+        {
+            out.flush();
+        }
+
+        //Αδειάζω τo αρχείo username2.txt
+        try (PrintWriter out = new PrintWriter(new FileWriter("src/resources/username2_details.txt")))
+        {
+            out.flush();
+        }
+
+        //Αδειάζω τo αρχείo username3.txt
+        try (PrintWriter out = new PrintWriter(new FileWriter("src/resources/username3_details.txt")))
+        {
+            out.flush();
+        }
+
+        //Αδειάζω τo αρχείo username4.txt
+        try (PrintWriter out = new PrintWriter(new FileWriter("src/resources/username4_details.txt")))
+        {
+            out.flush();
+        }
+
+        //Αδειάζω τo αρχείo clientUsername_details.txt
+        try (PrintWriter out = new PrintWriter(new FileWriter("src/resources/clientUsername_details.txt")))
+        {
+            out.flush();
+        }
+
     }
 
 }

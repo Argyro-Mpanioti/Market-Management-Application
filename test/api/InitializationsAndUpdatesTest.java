@@ -22,9 +22,9 @@ public class InitializationsAndUpdatesTest
      * χειρισμό των αρχείων manager_details2.txt, client_details2.txt και products2.txt
      */
     @Before
-    public void SetUp() throws IOException {
+    public void SetUp() throws IOException
+    {
         //Αντιγράφω τα αρχεία manager_details.txt, client_details.txt και products.txt στα αρχεία manager_details2.txt, client_details2.txt και products2.txt
-
         String line;
         try(BufferedReader in=new BufferedReader(new FileReader("src/resources/manager_details.txt"));
             BufferedWriter out=new BufferedWriter(new FileWriter("src/resources/manager_details2.txt")))
