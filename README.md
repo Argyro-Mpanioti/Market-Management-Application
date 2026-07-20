@@ -1,2 +1,2 @@
-Team Member A: Αργυρώ Μπανιώτη 4687 \
-Team Member B: Δέσποινα Νεράκη 4777
+Team Member A: Αργυρώ Μπανιώτη
+Team Member B: Δέσποινα Νεράκη
